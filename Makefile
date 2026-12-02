@@ -18,6 +18,9 @@ predict:
 train:
 	cargo run --bin train -q
 
+error:
+	cargo run --bin mse -q
+
 install:
 	@sh scripts/rust.sh install
 
@@ -25,4 +28,4 @@ uninstall:
 	@sh scripts/rust.sh uninstall
 
 
-.PHONY: predict train help install uninstall
+.PHONY: predict train error help install uninstall
