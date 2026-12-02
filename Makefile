@@ -5,6 +5,8 @@ help:
 		'Available commands:' \
 		'  make predict       Runs prediction.' \
 		'  make train         Runs training.' \
+		'  make error         Runs error displays.' \
+		'  make graph         create the graph.' \
 		'  make help          Displays this help (default command).' \
 		'  make install       Prompts for a login and installs Rust in /goinfre/<login>.' \
 		'  make uninstall     Prompts for a login and removes its Rust installation.' \
@@ -20,6 +22,9 @@ train:
 
 error:
 	cargo run --bin mse -q
+
+graph:
+	cargo run --bin graph -q
 
 install:
 	@sh scripts/rust.sh install

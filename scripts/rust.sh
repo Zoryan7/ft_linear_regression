@@ -18,14 +18,13 @@ esac
 
 rust_root="/goinfre/$login"
 bashrc="$HOME/.bashrc"
-block_begin='# >>> ft_linear_regression Rust >>>'
-block_end='# <<< ft_linear_regression Rust <<<'
+block_begin='# >>>  Rust >>>'
+block_end='# <<<  Rust <<<'
 
 export CARGO_HOME="$rust_root/.cargo"
 export RUSTUP_HOME="$rust_root/.rustup"
 export PATH="$CARGO_HOME/bin:$PATH"
 
-# Remove the project's Rust block while keeping the rest of .bashrc.
 remove_config()
 {
 	[ -f "$bashrc" ] || return 0
